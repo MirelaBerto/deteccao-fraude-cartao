@@ -77,9 +77,9 @@ Na fraude não detectada com menor probabilidade, `V14`, `V12` e `V11` foram as 
 
 V1 a V28 passaram por PCA para proteger a privacidade. Dá para saber qual variável pesou, mas não o que ela representa.
 
-## O que mudei em relação à aula
+## Decisões e melhorias do projeto
 
-- Limiar escolhido por validação cruzada no treino, comparado com o 0,3 da aula, em vez de fixo.
+- Limiar escolhido por validação cruzada no treino e comparado com 0,5 e 0,3.
 - Remoção de duplicadas antes da divisão.
 - `Time` convertido em hora do ciclo.
 - Teste de undersampling e SMOTE dentro do pipeline.
